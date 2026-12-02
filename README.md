@@ -5,14 +5,14 @@
 Olá! Me chamo Camilla Sophia Reinig dos Santos, sou do Rio Grande do Sul e estudo Ciência da Computação na Atitus Educação, em Passo Fundo. Atuo como desenvolvedora front-end júnior, trabalhando no dia a dia com TypeScript, React e Go. Gosto de construir interfaces bem feitas e de entender o que acontece por trás delas, do banco de dados à rede.
 
 <p align="left">
-    <a href="https://github.com/SEU-USUARIO?tab=repositories&sort=stargazers">
+    <a href="https://github.com/camilla-sophia?tab=repositories&sort=stargazers">
         <img 
             alt="Total de estrelas" 
             title="Total de estrelas GitHub" 
             src="https://custom-icon-badges.demolab.com/github/stars/SEU-USUARIO?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
         />
     </a>
-    <a href="https://github.com/SEU-USUARIO?tab=followers">
+    <a href="https://github.com/camilla-sophia?tab=followers">
         <img 
             alt="Seguidores" 
             title="Me siga no GitHub" 
@@ -24,10 +24,10 @@ Olá! Me chamo Camilla Sophia Reinig dos Santos, sou do Rio Grande do Sul e estu
 ### 🔗 Contato
 
 <p align="left">
-    <a href="https://www.linkedin.com/in/SEU-LINK-AQUI" target="_blank">
+    <a href="https://www.linkedin.com/in/camilla-sophia-615699266/)" target="_blank">
         <img alt="LinkedIn" title="LinkedIn" src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
     </a>
-    <a href="mailto:SEU-EMAIL-AQUI">
+    <a href="mailto:camillasophia3@gmail.com-AQUI">
         <img alt="Gmail" title="Email" src="https://img.shields.io/badge/-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
     </a>
 </p>
