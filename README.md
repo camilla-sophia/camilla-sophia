@@ -1,4 +1,4 @@
-# 👩🏻‍💻 Camilla Reinig
+# 👩🏻‍💻 Camilla Sophia
 
 **`Desenvolvedora Front-end Júnior`**
 
