@@ -4,23 +4,6 @@
 
 Olá! Me chamo Camilla Sophia Reinig dos Santos, sou do Rio Grande do Sul e estudo Ciência da Computação na Atitus Educação, em Passo Fundo. Atuo como desenvolvedora front-end júnior, trabalhando no dia a dia com TypeScript, React e Go. Gosto de construir interfaces bem feitas e de entender o que acontece por trás delas, do banco de dados à rede.
 
-<p align="left">
-    <a href="https://github.com/camilla-sophia?tab=repositories&sort=stargazers">
-        <img 
-            alt="Total de estrelas" 
-            title="Total de estrelas GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/stars/camilla-sophia?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
-        />
-    </a>
-    <a href="https://github.com/camilla-sophia?tab=followers">
-        <img 
-            alt="Seguidores" 
-            title="Me siga no GitHub!" 
-            src="https://custom-icon-badges.demolab.com/github/followers/camilla-sophia?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"
-        />
-    </a>
-</p>
-
 ### 🔗 Contato
 
 <p align="left">
